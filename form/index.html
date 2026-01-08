@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌈 Formulário Baby RP - Ultra Chique! 🎈</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="magic-particles" id="magicParticles"></div>
+            <div class="school-name">🏫 Centro Lisboa Escolar 🏫</div>
+            <div class="admin-link">
+                <a href="https://SEU-USUARIO.github.io/admin-baby-rp/" class="admin-access">🔐 Acesso Admin</a>
+            </div>
+            <h1>🎨 𝐅𝐨𝐫𝐦𝐮𝐥𝐚́𝐫𝐢𝐨 𝐎𝐟𝐢𝐜𝐢𝐚𝐥 – 𝐑𝐏 𝐝𝐞 𝐂𝐫𝐢𝐚𝐧𝐜̧𝐚 (𝐁𝐚𝐛𝐲𝐬) 🌟</h1>
+            <div class="floating-elements">
+                <div class="balloon">🎈</div>
+                <div class="star">⭐</div>
+                <div class="heart">💖</div>
+                <div class="rainbow">🌈</div>
+            </div>
+        </div>
+
+        <div class="intro-box">
+            <p>🎪 <strong>Bem-vindo ao nosso mundo mágico!</strong> 🎪</p>
+            <p>Este é o formulário obrigatório para quem deseja participar do RP de criança na <strong>Centro Lisboa Escolar</strong>. 
+            Aqui você irá confirmar que leu e entendeu todas as regras, além de fornecer suas informações para matrícula.</p>
+            
+            <div class="important-note">
+                <h3>🚨 Importante:</h3>
+                <p>O RP de criança é feito por pessoas adultas e crianças interpretando personagens infantis. 
+                É preciso ter responsabilidade, respeito e seguir todas as regras dentro e fora da <strong>Centro Lisboa Escolar</strong>.</p>
+            </div>
+        </div>
+
+        <form id="babyForm" class="form-container">
+            <!-- Seção 1: Informações Básicas -->
+            <div class="section">
+                <h2>🎮 Informações do Personagem</h2>
+                
+                <div class="form-group">
+                    <label for="nomeGame">1. Qual vai ser o seu nome in game? 🎯</label>
+                    <input type="text" id="nomeGame" name="nomeGame" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="idadePersonagem">2. Idade do seu personagem baby? 👶</label>
+                    <select id="idadePersonagem" name="idadePersonagem" required>
+                        <option value="">Selecione a idade</option>
+                        <option value="3">3 anos</option>
+                        <option value="4">4 anos</option>
+                        <option value="5">5 anos</option>
+                        <option value="6">6 anos</option>
+                        <option value="7">7 anos</option>
+                        <option value="8">8 anos</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="nomeReal">3. Nome do(a) jogador(a) real: 👤</label>
+                    <input type="text" id="nomeReal" name="nomeReal" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="discord">4. Qual seu discord? 💬</label>
+                    <input type="text" id="discord" name="discord" placeholder="exemplo#1234" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="idServidor">5. ID no servidor? In gamer 🆔</label>
+                    <input type="text" id="idServidor" name="idServidor" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="historia">6. História de RP de criança 📚</label>
+                    <textarea id="historia" name="historia" rows="15" placeholder="Conte a história do seu personagem com contexto e atenção..." required></textarea>
+                </div>
+            </div>
+
+            <!-- Seção 2: Regras e Frequência -->
+            <div class="section">
+                <h2>📋 Regras e Frequência Escolar</h2>
+                
+                <div class="form-group radio-group">
+                    <label>1. Você se compromete a comparecer pelo menos 3 vezes por semana nas aulas do RP de criança? 📅</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="frequencia" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="frequencia" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>2. Caso falte, você está ciente de que precisa justificar e entregar as atividades no sistema escolar? 📝</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="justificativa" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="justificativa" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comoJustificar">3. Explique como você justificaria uma falta na Centro Lisboa Escolar: 💭</label>
+                    <textarea id="comoJustificar" name="comoJustificar" rows="4" placeholder="Descreva como você procederia..." required></textarea>
+                </div>
+            </div>
+
+            <!-- Seção 3: Sistema e Discord -->
+            <div class="section">
+                <h2>💻 Uso do Sistema Escolar e Discord</h2>
+                
+                <div class="form-group radio-group">
+                    <label>Você possui Discord instalado no celular para acompanhar as aulas e atividades? 📱</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="discordCelular" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="discordCelular" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>1. Você sabe que é proibido usar bot para fazer as atividades? 🤖</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="botProibido" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="botProibido" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comportamentosProibidos">2. Liste 3 comportamentos proibidos no RP de criança: 🚫</label>
+                    <textarea id="comportamentosProibidos" name="comportamentosProibidos" rows="4" placeholder="1. &#10;2. &#10;3. " required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="rpSerio">3. O que significa "levar o RP de criança a sério"? 🎭</label>
+                    <textarea id="rpSerio" name="rpSerio" rows="4" placeholder="Explique sua compreensão..." required></textarea>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>4. Você entende que quebrar regras dentro ou fora da Centro Lisboa Escolar pode gerar advertência de 1000 meses? ⚠️</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="advertencia1" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="advertencia1" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="cocudos">5. Cite dois exemplos de coisas que um personagem criança não pode fazer no RP: 🚷</label>
+                    <textarea id="cocudos" name="cocudos" rows="4" placeholder="1. &#10;2. " required></textarea>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>6. Você sabe que é proibido usar palavrões, violência ou objetos ilegais? 🚨</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="violenciaProibida" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="violenciaProibida" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>7. Você entende que quebrar regras dentro ou fora da Centro Lisboa Escolar pode gerar advertência? ⚠️</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="advertencia2" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="advertencia2" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>8. Você está ciente que as atividades serão postadas de Segunda-feira a Sexta-feira e precisam ser feitas dentro do prazo? 📅</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="atividades" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="atividades" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>9. Você entende que quebrar regras dentro ou fora da Centro Lisboa Escolar pode gerar advertência? ⚠️</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="advertencia3" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="advertencia3" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>10. Você leu todas as regras no canal 📋・𝐑𝐞𝐠𝐫𝐚𝐬-𝐁𝐚𝐛𝐲𝐬? 📖</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="regrasLidas" value="sim" required> 🟢 Sim</label>
+                        <label><input type="radio" name="regrasLidas" value="nao" required> 🔴 Não</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Confirmação Final -->
+            <div class="section">
+                <h2>✨ Confirmação Final</h2>
+                
+                <div class="form-group">
+                    <label for="acordoFinal">Escreva aqui que está de acordo com todas as regras da Centro Lisboa Escolar: 📝</label>
+                    <textarea id="acordoFinal" name="acordoFinal" rows="4" placeholder="Confirme seu acordo com as regras da escola..." required></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="confirmacao" name="confirmacao" required>
+                        🌟 Eu confirmo que li, entendi e concordo com todas as regras do RP de criança da Centro Lisboa Escolar
+                    </label>
+                </div>
+            </div>
+
+            <div class="submit-section">
+                <button type="submit" class="submit-btn">
+                    🎉 Enviar Formulário Baby! 🎉
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="sync-system.js"></script>
+    <script src="notification-system.js"></script>
+    <script src="configuracao-rapida.js"></script>
+    <script src="fix-form-integration.js"></script>
+    <script src="config.js"></script>
+</body>
+</html>
